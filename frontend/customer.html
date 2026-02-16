@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="customer-container">
+        <h2>Submit Waste Collection Request</h2>
+        <form id="waste-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            
+            <label for="waste-amount">Amount of Waste (kg):</label>
+            <input type="number" id="waste-amount" name="waste-amount" required>
+            
+            <label for="waste-type">Type of Waste:</label>
+            <select id="waste-type" name="waste-type">
+                <option value="organic">Organic</option>
+                <option value="plastic">Plastic</option>
+                <option value="metal">Metal</option>
+            </select>
+            
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" required></textarea>
+            
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
